@@ -1,0 +1,45 @@
+main:
+MOV R1, 1
+MUL R1, 2
+MOV t1, R1
+MOV R1, t1
+ADD R1, 3
+MOV t2, R1
+MOV R1, t2
+DIV R1, 4
+MOV t3, R1
+MOV var1, t3
+MOV R1, True
+CMP R1, 0
+SETE AL
+MOV t4, AL
+MOV R1, t4
+CMP R1, 0
+SETE AL
+MOV t5, AL
+MOV R1, t5
+CMP R1, False
+SETE AL
+MOV t6, AL
+MOV R1, t6
+OR R1, True
+MOV t7, R1
+MOV var2, t7
+CMP var2, 0
+JNE l0
+MOV R1, 2
+MUL R1, 3
+MOV t8, R1
+MOV R1, t8
+ADD R1, 1
+MOV t9, R1
+MOV R1, t9
+ADD R1, 4
+MOV t10, R1
+MOV EAX, t10
+RET
+JMP l1
+l0:
+MOV EAX, var1
+RET
+l1:

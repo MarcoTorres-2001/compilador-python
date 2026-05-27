@@ -1,0 +1,19 @@
+int main(){
+	bool x;
+	int y;
+	x = true;
+	y = 2;
+	if(x == 3){
+		x = !false && true;
+		y = 3 - 6 * 2;
+	}else{
+		x = false || true;
+		y = 5 + 1 / 4;
+	}
+	
+	if (y){
+		return 1;
+	}else{
+		return 0;
+	}
+}

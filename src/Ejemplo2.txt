@@ -1,0 +1,13 @@
+int main(){
+	bool x;
+	int y;
+	while(True){
+		x = !x;
+		if(x){
+			y = 1;
+		}else{
+			y = 2;
+		}
+		return y;
+	}
+}

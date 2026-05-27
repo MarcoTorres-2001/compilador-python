@@ -1,0 +1,22 @@
+main:
+t1 = 1 * 2
+t2 = t1 + 3
+t3 = t2 / 4
+var1 = t3
+
+t4 = True == 0
+t5 = t4 == 0
+t6 = t5 == False
+t7 = t6 || True
+var2 = t7
+
+if var2 goto l0
+t8 = 2 * 3
+t9 = t8 + 1
+t10 = t9 + 4
+return t10
+
+goto l1
+l0:
+return var1
+l1:
